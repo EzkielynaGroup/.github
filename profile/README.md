@@ -4,6 +4,7 @@ An independent AI API gateway: one key for DeepSeek, GLM, Kimi, Qwen, MiniMax, C
 
 | | |
 |---|---|
+| Website (products, live model prices, docs) | [ezkielyna.com](https://ezkielyna.com) |
 | OpenAI format | `https://api.ezkielyna.store/v1` |
 | Anthropic format (Claude Code, Anthropic SDK) | `https://api.ezkielyna.store` (no `/v1`) |
 | Models and live prices | [ezkielyna.store/models](https://ezkielyna.store/models?utm_source=github&utm_medium=org-profile) · [IDR prices](https://ezkielyna.store/harga-api-ai?utm_source=github&utm_medium=org-profile) |
