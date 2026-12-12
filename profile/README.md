@@ -1,5 +1,7 @@
 ## Ezkielyna
 
+[![Powered by Ezkielyna API](https://ezkielyna.store/badge/powered-by-ezkielyna.svg)](https://ezkielyna.store/)
+
 An independent AI API gateway: one key for DeepSeek, GLM, Kimi, Qwen, MiniMax, Claude, GPT, Gemini and more, through endpoints compatible with OpenAI and Anthropic. Prepaid API Credit from $0.5, paid with QRIS (DANA, GoPay, OVO, m-banking), USDT or Binance Pay. Billed per token; the balance does not expire.
 
 | | |
